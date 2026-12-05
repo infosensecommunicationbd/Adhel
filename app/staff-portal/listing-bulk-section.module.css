@@ -1,0 +1,198 @@
+/* Settings > AI listings. Cards, buttons, and fields come from the portal's
+   shared classes; only the review list's own layout lives here. */
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 14px;
+  margin-top: 12px;
+}
+
+.toolbar label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 200px;
+}
+
+.grow {
+  flex: 1 1 240px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.summary {
+  margin: 10px 0 0;
+  font-size: 12.5px;
+  color: #6f6f6f;
+}
+
+.spin {
+  animation: listing-bulk-spin 0.9s linear infinite;
+}
+
+@keyframes listing-bulk-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.head strong {
+  display: block;
+  font-size: 14px;
+}
+
+.head small {
+  display: block;
+  margin-top: 2px;
+  color: #777;
+  font-size: 12px;
+}
+
+.badge,
+.badgeApplied,
+.badgeError {
+  flex: none;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  background: #f1f1f1;
+  color: #555;
+}
+
+.badgeApplied {
+  background: #e6f4ea;
+  color: #1e6b32;
+}
+
+.badgeError {
+  background: #fdecea;
+  color: #b3261e;
+}
+
+.current {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #444;
+}
+
+.current span {
+  font-weight: 600;
+  color: #888;
+}
+
+.error {
+  margin: 0;
+  font-size: 12.5px;
+  color: #b3261e;
+}
+
+.applied {
+  margin: 0;
+  padding: 10px 12px;
+  border-left: 3px solid #1e6b32;
+  background: #f5faf6;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #333;
+}
+
+.draft {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border: 1px dashed #d9d9d9;
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.draft label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 14px;
+}
+
+.counter {
+  margin-left: 6px;
+  font-size: 11px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: #8a8a8a;
+}
+
+.rowActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.rowActions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+@media (max-width: 720px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spin {
+    animation: none;
+  }
+}

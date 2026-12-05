@@ -1,0 +1,45 @@
+# Public-portfolio checkout: keep build artifacts, tool caches, and secrets out.
+
+# dependencies
+node_modules
+.pnp
+.pnp.*
+
+# testing / coverage
+coverage
+
+# next.js / vite / wrangler caches
+.next/
+.vinext/
+out/
+dist/
+.wrangler/
+.vercel
+
+# misc
+.DS_Store
+*.pem
+*.tsbuildinfo
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env and credentials
+.env*
+!.env.example
+STAFF_LOGIN.md
+
+# agent / local preview logs
+.openai/*
+!.openai/hosting.json
+.claude/settings.local.json
+.claude/worktrees/
+
+# ---------------------------------------------------------------------------
+# The rules below were also active in the original checkout.
+# ---------------------------------------------------------------------------
+/node_modules/@next/swc-win32-x64-msvc/next-swc.win32-x64-msvc.node
+/node_modules/@supabase/cli-windows-x64/bin/supabase.exe

@@ -1,0 +1,120 @@
+/* Styles for the product form's "Listing & search" section. A module rather
+   than globals.css so the section owns its look and nothing else picks up
+   these names by accident. Field, grid, and button styles come from the
+   portal's shared classes; only the assistant's own pieces are here. */
+
+.assistant {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border: 1px dashed #d9d9d9;
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+}
+
+.draftButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.draftButton:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.spin {
+  animation: listing-spin 0.9s linear infinite;
+}
+
+@keyframes listing-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.auto {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: #444;
+  cursor: pointer;
+}
+
+.auto input {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: var(--red, #d41520);
+}
+
+.status,
+.error {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.status {
+  color: #2f6b3a;
+}
+
+.status a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.error {
+  color: #b3261e;
+}
+
+.counter,
+.counterOver {
+  margin-left: 6px;
+  font-size: 11px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: #8a8a8a;
+}
+
+.counterOver {
+  color: #b3261e;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chips li {
+  padding: 3px 9px;
+  border: 1px solid #e3e3e3;
+  border-radius: 999px;
+  background: #fff;
+  font-size: 12px;
+  color: #333;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spin {
+    animation: none;
+  }
+}

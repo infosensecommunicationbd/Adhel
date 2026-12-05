@@ -1,0 +1,48 @@
+/* The tag row under a product's overview: each tag is a link into the shop's
+   own search, which is what makes it worth a crawler's while — a product
+   page that links to "premium rice" gives that search page a real anchor. */
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #ececec;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #777;
+}
+
+.tags ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags a {
+  display: inline-block;
+  padding: 4px 11px;
+  border: 1px solid #e3e3e3;
+  border-radius: 999px;
+  background: #fff;
+  color: #222;
+  font-size: 12.5px;
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.tags a:hover,
+.tags a:focus-visible {
+  border-color: #d41520;
+  color: #d41520;
+}

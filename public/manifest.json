@@ -1,0 +1,28 @@
+{
+  "name": "Adhel Mart Staff Portal",
+  "short_name": "Adhel Staff",
+  "description": "Sales, stock, and orders for Adhel Mart — works without internet and syncs when a connection returns.",
+  "id": "/staff-portal",
+  "start_url": "/staff-portal",
+  "scope": "/staff-portal",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#d41520",
+  "background_color": "#ffffff",
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

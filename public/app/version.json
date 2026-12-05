@@ -1,0 +1,5 @@
+{
+    "version":  "1.6.0",
+    "url":  "https://adhel-one.vercel.app/app/AdhelScanner.apk",
+    "notes":  "Trash. Deleting a product now moves it to the trash instead of removing it for good: open a product, tap the three-dot menu, Move to trash. A new Trash button next to Add product on the Products tab lists everything deleted in the last 30 days (products, customers, vendors, categories, orders, purchase orders, coupons), with Restore and Delete forever on each; administrators can also empty the whole trash. Items go for good after 30 days. Move to trash and the Trash page are for admins and managers."
+}

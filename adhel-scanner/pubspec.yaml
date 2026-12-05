@@ -1,0 +1,43 @@
+name: adhel_scanner
+description: "Adhel Mart's phone barcode scanner â€” scans land in the staff portal's live sale."
+publish_to: 'none'
+# The build number after the `+` becomes the Android versionCode, and
+# `--split-per-abi` multiplies it: arm64 ships as 2000 + build (see
+# FlutterPluginConstants.ABI_VERSION). Build 13 therefore installed as 2013,
+# so this MUST keep rising â€” a universal build would emit a bare 14 and
+# Android would refuse to install it over what is already on the phone.
+version: 1.6.0+23
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  audioplayers: ^6.8.1
+  flutter:
+    sdk: flutter
+  image_picker: ^1.2.3
+  mobile_scanner: ^7.4.0
+  package_info_plus: ^10.2.1
+  supabase_flutter: ^2.17.2
+  url_launcher: ^6.3.2
+  wakelock_plus: ^1.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+# Launcher icon: the Adhel brand ring with a barcode strip, generated from
+# assets/icon by `dart run flutter_launcher_icons`.
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/icon.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/icon/icon_foreground.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/scan.wav
